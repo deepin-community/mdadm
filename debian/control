@@ -1,17 +1,17 @@
 Source: mdadm
 Section: admin
 Priority: optional
-Maintainer: Felix Lechner <felix.lechner@lease-up.com>
+Maintainer: Daniel Baumann <daniel.baumann@progress-linux.org>
 Build-Depends:
  debhelper-compat (= 13),
  libudev-dev,
  groff-base,
  po-debconf
-Standards-Version: 4.5.1
+Standards-Version: 4.6.1
 Rules-Requires-Root: no
-Vcs-Git: https://salsa.debian.org/lechner/mdadm.git -b debian/master
-Vcs-Browser: https://salsa.debian.org/lechner/mdadm
-Homepage: http://neil.brown.name/blog/mdadm
+Vcs-Git: https://salsa.debian.org/debian/mdadm.git -b debian/master
+Vcs-Browser: https://salsa.debian.org/debian/mdadm
+Homepage: https://raid.wiki.kernel.org/index.php/Linux_Raid
 
 Package: mdadm
 Architecture: linux-any
@@ -41,7 +41,8 @@ Section: debian-installer
 Package-Type: udeb
 Architecture: linux-any
 Depends:
- ${shlibs:Depends}
+ ${shlibs:Depends},
+ ${misc:Depends}
 Description: Tool to administer Linux MD arrays (software RAID)
  The mdadm utility can be used to create, manage, and monitor MD
  (multi-disk) arrays for software RAID or multipath I/O.

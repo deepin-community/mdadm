@@ -9,8 +9,8 @@ it'll just do what it's supposed to do, so just run it.
 
 --- a/systemd/mdmonitor.service
 +++ b/systemd/mdmonitor.service
-@@ -10,7 +10,4 @@ Description=MD array monitor
- DefaultDependencies=no
+@@ -11,7 +11,4 @@ DefaultDependencies=no
+ Documentation=man:mdadm(8)
  
  [Service]
 -Environment=  MDADM_MONITOR_ARGS=--scan
