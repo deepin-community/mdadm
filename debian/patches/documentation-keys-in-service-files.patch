@@ -74,4 +74,4 @@ This patch header follows DEP-3: http://dep.debian.net/deps/dep3/
 +Documentation=man:mdadm(8)
  
  [Service]
- ExecStart=BINDIR/mdadm --monitor --scan
+ Environment=  MDADM_MONITOR_ARGS=--scan

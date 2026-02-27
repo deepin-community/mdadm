@@ -159,7 +159,16 @@ This patch header follows DEP-3: http://dep.debian.net/deps/dep3/
  any recovery at all.
  
  When used on an array that has no metadata (i.e. it was built with
-@@ -2896,7 +2896,7 @@ long time.  A
+@@ -1821,7 +1821,7 @@ Details of
+ .B check
+ and
+ .B repair
+-can be found it
++can be found in
+ .IR md (4)
+ under
+ .BR "SCRUBBING AND MISMATCHES" .
+@@ -2901,7 +2901,7 @@ long time.  A
  is required.  If the array is not simultaneously being grown or
  shrunk, so that the array size will remain the same - for example,
  reshaping a 3-drive RAID5 into a 4-drive RAID6 - the backup file will
@@ -168,7 +177,7 @@ This patch header follows DEP-3: http://dep.debian.net/deps/dep3/
  operation, as described below under LAYOUT CHANGES.
  
  .SS CHUNK-SIZE AND LAYOUT CHANGES
-@@ -2934,7 +2934,8 @@ option in Grow mode. Currently this work
+@@ -2939,7 +2939,8 @@ option in Grow mode. Currently this work
  .B ppl
  and
  .B resync

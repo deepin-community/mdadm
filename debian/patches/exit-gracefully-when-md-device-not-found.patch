@@ -6,7 +6,7 @@ Forwarded: no
 This patch header follows DEP-3: http://dep.debian.net/deps/dep3/
 --- a/Monitor.c
 +++ b/Monitor.c
-@@ -538,8 +538,14 @@ static int check_array(struct state *st,
+@@ -539,8 +539,14 @@ static int check_array(struct state *st,
  	if (fd < 0)
  		goto disappeared;
  

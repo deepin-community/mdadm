@@ -1,14 +1,58 @@
-mdadm (4.2~rc2.1-1+dde) UNRELEASED; urgency=medium
+mdadm (4.2-5) sid; urgency=medium
 
-  * update
+  * Uploading to sid.
+  * Adopting package (Closes: #1009983).
 
- -- Felix Lechner <felix.lechner@lease-up.com>  Wed, 27 Jul 2022 09:03:54 +0800
+ -- Daniel Baumann <daniel.baumann@progress-linux.org>  Fri, 24 Feb 2023 15:37:15 +0100
 
-mdadm (4.2~rc2.1-1+dde) unstable; urgency=medium
+mdadm (4.2-4) unstable; urgency=medium
 
-  * Add sunway support.
+  * QA upload
 
- -- Miao Changwei <miaochangwei@uniontech.com>  Fri, 06 May 2022 15:52:35 +0800
+  [ Debian Janitor ]
+  * Remove constraints unnecessary since buster
+  * Add missing ${misc:Depends} to Depends for mdadm-udeb.
+  * Remove 1 obsolete maintscript entry.
+
+  [ Graham Inggs ]
+  * Ship /etc/mdadm directory again to prevent dpkg warning:
+    unable to delete old directory '/etc/mdadm': Directory not empty
+    (Closes: #1004475)
+  * Display $(DEB_VENDOR) $(DEB_VERSION) in mdadm --version output
+    (Closes: #1000663)
+  * Drop /lib/udev/rules.d/64-md-raid-assembly.rules from Ubuntu's
+    mdadm-udeb, no longer built there
+  * Install Ubuntu's Apport package hook with install instead of
+    a second call to dh_install, which clears the execute permission
+    on /usr/share/mdadm/mdcheck
+  * Bump Standards-Version to 4.6.1, no changes
+
+ -- Graham Inggs <ginggs@debian.org>  Sun, 26 Jun 2022 08:47:12 +0000
+
+mdadm (4.2-3) unstable; urgency=medium
+
+  * Orphan.
+  * Point Vcs fields to 'debian' namespace on Salsa.
+
+ -- Felix Lechner <felix.lechner@lease-up.com>  Thu, 21 Apr 2022 10:14:07 -0700
+
+mdadm (4.2-2) unstable; urgency=medium
+
+  * Add host name to default value for MAILFROM address. (See: #1006464)
+
+ -- Felix Lechner <felix.lechner@lease-up.com>  Mon, 28 Feb 2022 04:58:49 -0800
+
+mdadm (4.2-1) unstable; urgency=medium
+
+  * New upstream release.
+  * Fix typo in manual page. (Closes: #1003226)
+  * Set upstream's home page to Linux Raid Wiki.
+  * Adjust Lintian override for new install location.
+  * Bump Standards-Version to 4.6.0.
+  * Reorder patches for easier submission upstream.
+  * Refresh Debian patches.
+
+ -- Felix Lechner <felix.lechner@lease-up.com>  Fri, 07 Jan 2022 09:36:34 -0800
 
 mdadm (4.2~rc2-7) unstable; urgency=medium
 
